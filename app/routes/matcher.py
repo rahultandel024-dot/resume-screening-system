@@ -38,3 +38,19 @@ def match_job(job: JobDescription):
         "skills_found_in_job": job_skills,
         "match_score": round(match_score, 2)
     }
+@router.get("/skills")
+def get_skills():
+    return {
+        "skills": [
+            "Python",
+            "FastAPI",
+            "Flask",
+            "SQL",
+            "MySQL",
+            "PostgreSQL",
+            "Docker",
+            "Git",
+            "GitHub",
+            "Linux"
+        ]
+    }
